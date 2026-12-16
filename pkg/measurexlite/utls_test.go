@@ -6,7 +6,7 @@ import (
 
 	"github.com/ooni/probe-engine/pkg/mocks"
 	"github.com/ooni/probe-engine/pkg/model"
-	utls "gitlab.com/yawning/utls.git"
+	utls "github.com/refraction-networking/utls"
 )
 
 func TestNewTLSHandshakerUTLS(t *testing.T) {

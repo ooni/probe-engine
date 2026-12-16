@@ -454,12 +454,12 @@ func TestAndroidBuildCdepsZlib(t *testing.T) {
 		expect: []buildtooltest.ExecExpectations{{
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://zlib.net/zlib-1.3.2.tar.gz",
+				"curl", "-fsSLO", "https://zlib.net/zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "zlib-1.3.2.tar.gz",
+				"tar", "-xf", "zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -507,12 +507,12 @@ func TestAndroidBuildCdepsZlib(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://zlib.net/zlib-1.3.2.tar.gz",
+				"curl", "-fsSLO", "https://zlib.net/zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "zlib-1.3.2.tar.gz",
+				"tar", "-xf", "zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -560,12 +560,12 @@ func TestAndroidBuildCdepsZlib(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://zlib.net/zlib-1.3.2.tar.gz",
+				"curl", "-fsSLO", "https://zlib.net/zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "zlib-1.3.2.tar.gz",
+				"tar", "-xf", "zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -613,12 +613,12 @@ func TestAndroidBuildCdepsZlib(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://zlib.net/zlib-1.3.2.tar.gz",
+				"curl", "-fsSLO", "https://zlib.net/zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "zlib-1.3.2.tar.gz",
+				"tar", "-xf", "zlib-1.4.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -716,12 +716,12 @@ func TestAndroidBuildCdepsOpenSSL(t *testing.T) {
 		expect: []buildtooltest.ExecExpectations{{
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.6.3.tar.gz",
+				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "openssl-3.6.3.tar.gz",
+				"tar", "-xf", "openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -771,12 +771,12 @@ func TestAndroidBuildCdepsOpenSSL(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.6.3.tar.gz",
+				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "openssl-3.6.3.tar.gz",
+				"tar", "-xf", "openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -826,12 +826,12 @@ func TestAndroidBuildCdepsOpenSSL(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.6.3.tar.gz",
+				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "openssl-3.6.3.tar.gz",
+				"tar", "-xf", "openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -881,12 +881,12 @@ func TestAndroidBuildCdepsOpenSSL(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.6.3.tar.gz",
+				"curl", "-fsSLO", "https://www.openssl.org/source/openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "openssl-3.6.3.tar.gz",
+				"tar", "-xf", "openssl-3.5.10.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -1752,12 +1752,12 @@ func TestAndroidBuildCdepsTor(t *testing.T) {
 		expect: []buildtooltest.ExecExpectations{{
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.14.tar.gz",
+				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "tor-0.4.9.14.tar.gz",
+				"tar", "-xf", "tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -1841,12 +1841,12 @@ func TestAndroidBuildCdepsTor(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.14.tar.gz",
+				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "tor-0.4.9.14.tar.gz",
+				"tar", "-xf", "tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -1930,12 +1930,12 @@ func TestAndroidBuildCdepsTor(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.14.tar.gz",
+				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "tor-0.4.9.14.tar.gz",
+				"tar", "-xf", "tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
@@ -2019,12 +2019,12 @@ func TestAndroidBuildCdepsTor(t *testing.T) {
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.14.tar.gz",
+				"curl", "-fsSLO", "https://www.torproject.org/dist/tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},
 			Argv: []string{
-				"tar", "-xf", "tor-0.4.9.14.tar.gz",
+				"tar", "-xf", "tor-0.4.9.18.tar.gz",
 			},
 		}, {
 			Env: []string{},

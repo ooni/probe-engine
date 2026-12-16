@@ -2,7 +2,7 @@ package mocks
 
 import (
 	"github.com/ooni/probe-engine/pkg/model"
-	utls "gitlab.com/yawning/utls.git"
+	utls "github.com/refraction-networking/utls"
 )
 
 // MeasuringNetwork allows mocking [model.MeasuringNetwork].

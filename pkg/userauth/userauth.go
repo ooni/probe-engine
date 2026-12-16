@@ -30,11 +30,26 @@ type CredentialConfig struct {
 	MeasurementCountRange ParamRange `json:"measurement_count_range"`
 }
 
-// RotatedCredential is the outcome of a successful authenticated submission.
+// RotatedCredential is the outcome of a submission.
 type RotatedCredential struct {
 	// Credential is the updated credential to persist for the next submission.
 	Credential string
 
 	// MeasurementUID is the collector-assigned measurement identifier.
 	MeasurementUID string
+
+	// VerificationStatus is the anonymous-credential verification outcome.
+	VerificationStatus string
+
+	// Error is a non-fatal error reported by the backend.
+	Error string
+}
+
+// credentialFFI is the userauth FFI the submitter depends on.
+type credentialFFI interface {
+	register(url, publicParams, manifestVersion string) (string, error)
+	submit(url, content, probeCC, probeASN string, cfg *CredentialConfig) (RotatedCredential, error)
+	probeID(credentialB64, probeASN, probeCC string) (string, error)
+	migrateCredential(credentialB64, publicParams string) (string, error)
+	protocolVersion() (string, error)
 }
