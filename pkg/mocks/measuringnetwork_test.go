@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/ooni/probe-engine/pkg/model"
-	utls "gitlab.com/yawning/utls.git"
+	utls "github.com/refraction-networking/utls"
 )
 
 func TestMeasuringN(t *testing.T) {
